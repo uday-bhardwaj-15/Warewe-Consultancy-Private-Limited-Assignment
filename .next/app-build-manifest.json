@@ -1,0 +1,48 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-a84fb553447685f3.js",
+      "static/chunks/4bd1b696-cf72ae8a39fa05aa.js",
+      "static/chunks/964-7a34cadcb7695cec.js",
+      "static/chunks/main-app-1c2d3899777ccdce.js",
+      "static/chunks/app/_not-found/page-0e892297902f120c.js"
+    ],
+    "/api/requests/history/[id]/route": [
+      "static/chunks/webpack-a84fb553447685f3.js",
+      "static/chunks/4bd1b696-cf72ae8a39fa05aa.js",
+      "static/chunks/964-7a34cadcb7695cec.js",
+      "static/chunks/main-app-1c2d3899777ccdce.js",
+      "static/chunks/app/api/requests/history/[id]/route-2ef511d9162027e3.js"
+    ],
+    "/api/requests/execute/route": [
+      "static/chunks/webpack-a84fb553447685f3.js",
+      "static/chunks/4bd1b696-cf72ae8a39fa05aa.js",
+      "static/chunks/964-7a34cadcb7695cec.js",
+      "static/chunks/main-app-1c2d3899777ccdce.js",
+      "static/chunks/app/api/requests/execute/route-2ef511d9162027e3.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-a84fb553447685f3.js",
+      "static/chunks/4bd1b696-cf72ae8a39fa05aa.js",
+      "static/chunks/964-7a34cadcb7695cec.js",
+      "static/chunks/main-app-1c2d3899777ccdce.js",
+      "static/css/33b0fb5c19bc0ab6.css",
+      "static/chunks/app/layout-fd8bd732790c7677.js"
+    ],
+    "/api/requests/history/route": [
+      "static/chunks/webpack-a84fb553447685f3.js",
+      "static/chunks/4bd1b696-cf72ae8a39fa05aa.js",
+      "static/chunks/964-7a34cadcb7695cec.js",
+      "static/chunks/main-app-1c2d3899777ccdce.js",
+      "static/chunks/app/api/requests/history/route-2ef511d9162027e3.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-a84fb553447685f3.js",
+      "static/chunks/4bd1b696-cf72ae8a39fa05aa.js",
+      "static/chunks/964-7a34cadcb7695cec.js",
+      "static/chunks/main-app-1c2d3899777ccdce.js",
+      "static/chunks/728-5113c73a8d999ba4.js",
+      "static/chunks/app/page-b6675ef0618ee8f9.js"
+    ]
+  }
+}

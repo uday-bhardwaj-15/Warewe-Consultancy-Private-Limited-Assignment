@@ -1,0 +1,8 @@
+{
+  "/api/requests/history/[id]/route": "/api/requests/history/[id]",
+  "/api/requests/execute/route": "/api/requests/execute",
+  "/_not-found/page": "/_not-found",
+  "/api/requests/history/route": "/api/requests/history",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/"
+}

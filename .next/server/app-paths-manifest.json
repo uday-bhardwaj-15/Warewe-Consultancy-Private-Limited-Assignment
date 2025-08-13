@@ -1,0 +1,8 @@
+{
+  "/api/requests/history/[id]/route": "app/api/requests/history/[id]/route.js",
+  "/api/requests/execute/route": "app/api/requests/execute/route.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/requests/history/route": "app/api/requests/history/route.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js"
+}
